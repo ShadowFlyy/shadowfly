@@ -460,7 +460,6 @@
       $("#schedule-list").innerHTML = SCHEDULE.map((s) => {
         const isToday = s.day === today;
         return '<div class="day' + (isToday ? " today" : "") + (s.stream ? "" : " off") + '">' +
-          '<span class="day-name">' + DAY_NAMES[s.day] + (isToday ? " · Today" : "") + '</span>' +
           '<span>' + (s.label || "No stream") + '</span>' +
           '<span class="day-time">' + (s.time || "") + '</span></div>';
       }).join("");
